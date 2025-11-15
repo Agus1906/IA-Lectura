@@ -14,7 +14,7 @@ function App() {
       {/* 🔹 Barra de navegación superior */}
       <Navbar bg="light" expand="md" className="mb-3 border-bottom shadow-sm">
         <Container>
-          <Navbar.Brand as={Link} to="/">Lectura IA</Navbar.Brand>
+          <Navbar.Brand as={Link} to="/">Fluaidez</Navbar.Brand>
           <Navbar.Toggle aria-controls="main-navbar" />
           <Navbar.Collapse id="main-navbar">
             <Nav className="me-auto">

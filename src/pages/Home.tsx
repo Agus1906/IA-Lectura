@@ -9,7 +9,7 @@ export default function Home() {
         {/* Título y descripción */}
         <div className="mb-5">
           <h1 className="fw-bold display-5">
-            Bienvenido a <span className="text-gradient">Lectura IA</span>
+            Bienvenido a <span className="text-gradient">Fluaidez</span>
           </h1>
           <p className="text-muted fs-5">
             Analizá las lecturas de tus alumnos con inteligencia artificial 🤖📚
